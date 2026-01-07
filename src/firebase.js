@@ -9,12 +9,13 @@ import { getFirestore } from 'firebase/firestore';
 // Você pode também usar variáveis de ambiente (recomendado para produção)
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "SUA_API_KEY_AQUI",
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN || "seu-projeto.firebaseapp.com",
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "seu-projeto-id",
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET || "seu-projeto.appspot.com",
-  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "123456789",
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || "1:123456789:web:abc123def456"
+apiKey: "AIzaSyDkQJK0DON_cs-J1BMF5QWrSCAcDqRVLXU",
+  authDomain: "animetracker-4445f.firebaseapp.com",
+  projectId: "animetracker-4445f",
+  storageBucket: "animetracker-4445f.firebasestorage.app",
+  messagingSenderId: "848432028912",
+  appId: "1:848432028912:web:2b05dbd15b0f5531bcb635",
+  measurementId: "G-972BS3BHRQ"
 };
 
 // Inicializar Firebase
